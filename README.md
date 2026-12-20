@@ -52,6 +52,12 @@ Checked on 20 December 2026. Re-check before final submission, as government sit
 Walled City Authority tour, hotel and cab pages; Serena Hotels (Hunza, Altit, Shigar); Booking.com (recommended on the Gilgit-Baltistan tourism FAQ); PIA, Airblue, AirSial; Sastaticket; Daewoo Express; Pakistan Railways.
 Bus routes vary, so check that Daewoo serves your route. Some government sites could not be opened from the build environment (kptourism.com, nha.gov.pk, pmd.gov.pk): click each once before submission.
 
+## Project Goals
+
+- Showcase the natural beauty and tourist destinations of Pakistan.
+- Introduce visitors to Pakistan's culture and historical heritage.
+- Help users discover interesting places and plan their travels.
+  
 ## Team
 Student-Roll number
 Muqadass Jilani-2601493
