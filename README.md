@@ -1,6 +1,6 @@
 # Explore Pakistan
 
-A tourism and travel website for Pakistan: northern valleys, historic cities and coastal regions in one clear guide. Built for the Application of ICT semester project (BSIT I, Air University).
+Explore Pakistan is a tourism website designed to introduce visitors to the beautiful destinations, cultural heritage, and natural landscapes of Pakistan. It helps users discover popular places, explore travel information, and learn more about different regions of the country. Built for the Application of ICT semester project (BSIT I, Air University).
 
 ## Features
 - Sticky navigation with smooth scrolling and a mobile menu
@@ -18,7 +18,7 @@ A tourism and travel website for Pakistan: northern valleys, historic cities and
 - Dark/light theme, scroll progress bar, responsive layout, validated contact form
 
 ## Run locally
-1. Clone the repository: `git clone <your-repo-url>`
+1. Clone the repository: `git clone [https://github.com/Khunsha-531/explore-pakistan.git](https://github.com/Khunsha-531/explore-pakistan.git)`
 2. Open the folder in VS Code.
 3. Right-click `index.html` and choose Open with Live Server (or just open the file in a browser).
 
@@ -28,8 +28,8 @@ explore-pakistan/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
-├── images/      (add your photos here)
-├── docs/        (planning, user stories, mockups)
+├── images/      (destination and landmark photos)
+├── docs/        (project planning and documentation)
 └── README.md
 ```
 
@@ -37,7 +37,7 @@ explore-pakistan/
 HTML5, CSS3 (variables, grid, flexbox, media queries), vanilla JavaScript, Git and GitHub.
 
 ## Notes
-- Photos: add these files to `images/` and they appear automatically (a colour gradient shows until then): `hunza.jpeg`, `skardu.jpeg`, `swat.jpeg`, `lahore.jpeg`, `gwadar.jpeg`, `baltit-fort.jpeg`, `walled-city.jpeg`, `deosai.jpeg`. Resize to about 1400px wide and under 400 KB each.
+- - The `images/` folder contains photos of destinations and landmarks used throughout the website: `hunza.jpeg`, `skardu.jpeg`, `swat.jpeg`, `lahore.jpeg`, `gwadar.jpeg`, `baltit-fort.jpeg`, `walled-city.jpeg`, `deosai.jpeg`. Resize to about 1400px wide and under 400 KB each.
 - Photo credits: list the photographer and source for every image here.
 - Budget figures are rough estimates, not real prices.
 
@@ -53,4 +53,8 @@ Walled City Authority tour, hotel and cab pages; Serena Hotels (Hunza, Altit, Sh
 Bus routes vary, so check that Daewoo serves your route. Some government sites could not be opened from the build environment (kptourism.com, nha.gov.pk, pmd.gov.pk): click each once before submission.
 
 ## Team
-Add your names and roll numbers here.
+Student-Roll number
+Muqadass Jilani-2601493
+Khunsha Aslam-2601531
+Hira Khalil-2601541
+Wareesha Amer-2605262
